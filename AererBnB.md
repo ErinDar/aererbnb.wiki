@@ -1,4 +1,4 @@
-`json` ### Welcome to AererBnB Wiki!
+### Welcome to AererBnB Wiki!
 
 Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 
@@ -16,8 +16,9 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 
 ## Redux State Shape
 
-`store = {
-session: {
+`
+store = {
+   session: {
 user: {}
 },
 allSpots: {
@@ -57,4 +58,5 @@ bookingId: {
 bookingInfo,
 Spot: {}
 }
-}`
+}
+`
