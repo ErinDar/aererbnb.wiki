@@ -16,7 +16,7 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 
 ## Redux State Shape
 
-`
+```
 store = {
    session: {
 user: {}
@@ -59,4 +59,4 @@ bookingInfo,
 Spot: {}
 }
 }
-`
+```
