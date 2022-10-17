@@ -19,44 +19,44 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 ```
 store = {
    session: {
-user: {}
-},
-allSpots: {
-spotId: {spotInfo}
-},
-individualSpot: {
-spotInfo,
-SpotImages: {
-url: "",
-preview: ""
-},
-Owner: {user(owner)}
-},
-userReviews: {
-reviewId: {
-reviewInfo,
-User: {},
-Spot: {},
-Images: ""
-}
-},
-spotReview: {
-reviewId: {
-reviewInfo,
-User: {},
-Images: ""
-}
-},
-spotBookings: {
-bookingId: {
-bookingInfo
-},
-User: {}
-},
-userBookings: {
-bookingId: {
-bookingInfo,
-Spot: {}
-}
-}
+      user: {}
+    },
+   allSpots: {
+      spotId: {spotInfo}
+    },
+   individualSpot: {
+      spotInfo,
+      SpotImages: {
+          url: "",
+          preview: ""
+        },
+      Owner: {user(owner)}
+      },
+   userReviews: {
+      reviewId: {
+         reviewInfo,
+         User: {},
+         Spot: {},
+         Images: ""
+        }
+      },
+   spotReview: {
+      reviewId: {
+         reviewInfo,
+         User: {},
+         Images: ""
+        }
+      },
+    spotBookings: {
+       bookingId: {
+         bookingInfo
+        },
+       User: {}
+      },
+    userBookings: {
+       bookingId: {
+         bookingInfo,
+         Spot: {}
+       }
+    }
 ```
