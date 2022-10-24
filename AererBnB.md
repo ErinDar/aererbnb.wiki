@@ -11,7 +11,7 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 ## Features
 
 * Spots
-* Bookings
+
 * Reviews
 
 ## Redux State Shape
