@@ -23,6 +23,12 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
   3. The user has not already left a review on the listing
 * In order to delete a review it must belong to the user logged in
 
+### User Profile
+* When logged in, the current user can access their personal listings via the Manage Listings page
+  1. They can edit listing and delete listings
+* When logged in, the current user can access their personal reviews on the Account page
+  1. They can only delete reviews
+
 ## Redux State Shape
 
 ```
