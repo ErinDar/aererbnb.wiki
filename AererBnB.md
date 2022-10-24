@@ -10,9 +10,18 @@ Here is a link to the [live site](https://aererbnb.herokuapp.com/).
 
 ## Features
 
-* Spots
+### Listings
+* Anyone can view all listings on the site landing page
+* Anyone can access the individual details of each listing
+* In order to create a listing a user must have an account and be logged in
+* In order to delete a listing it must belong to the user logged in
 
-* Reviews
+### Reviews
+* In order to leave a review:
+  1. A user must be logged in
+  2. The listing must not belong to the logged-in user
+  3. The user has not already left a review on the listing
+* In order to delete a review it must belong to the user logged in
 
 ## Redux State Shape
 
